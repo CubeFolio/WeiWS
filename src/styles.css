@@ -1,0 +1,101 @@
+@font-face {
+  font-family: Cover Noto;
+  src: url("./assets/noto-cover-1.woff2") format("woff2");
+  font-style: normal;
+  font-weight: 700 900;
+  font-display: swap;
+}
+
+:root {
+  font-family: system-ui, "Microsoft YaHei", "PingFang SC", sans-serif;
+  color: #142622;
+  background: #2935df;
+  font-synthesis: none;
+  --cobalt: #2935df;
+  --cream: #fffdf4;
+  --lime: #e9ff5e;
+  --ink: #142622;
+  --paper: #f0f3f0;
+  --line: #d4dfd7;
+  --green: #14352c;
+  --subtle: #4d625b;
+  --disabled-fill: #e9eff8;
+  --disabled-ink: #51617a;
+}
+
+* { box-sizing: border-box; }
+html, body { overflow-x: clip; }
+body { margin: 0; min-width: 280px; }
+html:has(.cover-page) { scrollbar-width: none; }
+button, input, select, textarea { font: inherit; }
+button, a, input, select, textarea { -webkit-tap-highlight-color: transparent; }
+button { cursor: pointer; }
+button:disabled { color: var(--disabled-ink); background: var(--disabled-fill); cursor: not-allowed; }
+a { color: inherit; }
+button:focus-visible, a:focus-visible, input:focus-visible, textarea:focus-visible, select:focus-visible, summary:focus-visible {
+  outline: 2px solid currentColor;
+  outline-offset: 4px;
+}
+.sr-only {
+  position: absolute; width: 1px; height: 1px; margin: -1px; padding: 0;
+  overflow: hidden; clip-path: inset(50%); white-space: nowrap; border: 0;
+}
+
+.quote-screen {
+  --surface: var(--cobalt);
+  --foreground: var(--cream);
+  --accent: var(--lime);
+  position: relative;
+  min-block-size: 100vh;
+  min-block-size: 100svh;
+  color: var(--foreground);
+  background: var(--surface);
+  padding: 19.1vh 8% 20vh 11.45%;
+  padding: 19.1svh 8% 20svh 11.45%;
+}
+.quote-lockup { max-inline-size: max-content; }
+.quote-zh { margin: 0; font-family: "Cover Noto", "Microsoft YaHei", "PingFang SC", sans-serif; font-weight: 900; }
+.quote-first, .quote-second { display: block; line-height: 1.045; white-space: nowrap; letter-spacing: -.025em; }
+.quote-first { font-size: min(10.9vw, 18.7vh); }
+.quote-second { font-size: min(12.72vw, 21.6vh); color: var(--accent); }
+.quote-second[data-long] { font-size: min(11.1vw, 21.6vh); }
+.quote-en {
+  margin: min(3.82vw, 7vh) 0 0 .67vw; font-size: clamp(17px, 2.58vw, 5.4vh);
+  line-height: 1.25; font-weight: 520; letter-spacing: .014em;
+  max-inline-size: 30em;
+}
+.screen-link {
+  display: inline-grid; place-items: center; position: absolute;
+  min-inline-size: 44px; min-block-size: 44px;
+  inset-inline-end: 11.35%; inset-block-end: 8.15%;
+  font: 700 clamp(18px, 1.76vw, 34px)/1.2 "Cover Noto", "Microsoft YaHei", system-ui, sans-serif;
+  text-decoration: none;
+}
+.screen-link:hover { text-decoration: underline; text-underline-offset: .23em; text-decoration-thickness: .065em; }
+.screen-link-start {
+  inset-inline-end: auto;
+  inset-inline-start: 11.45%;
+  font-size: clamp(14px, 1.25vw, 18px);
+  font-weight: 600;
+}
+.quote-library-label {
+  position: absolute; inset-block-start: 6%; inset-inline-start: 11.45%;
+  font: 700 clamp(14px, 1.6vw, 24px)/1.4 "Cover Noto", system-ui, sans-serif;
+  margin: 0;
+}
+.palette-0 { --surface: #e9ff5e; --foreground: #202b20; --accent: #3037bb; }
+.palette-1 { --surface: #ff7668; --foreground: #29232d; --accent: #271374; }
+.palette-2 { --surface: #442588; --foreground: #fffdf4; --accent: #ffad95; }
+.palette-3 { --surface: #ffcc55; --foreground: #222029; --accent: #442588; }
+.palette-4 { --surface: #133e34; --foreground: #fffdf4; --accent: #b9ff95; }
+
+@media (max-width: 650px) {
+  .quote-screen { padding: 19.75svh 7.5% 23svh 7.4%; }
+  .quote-first { font-size: min(15.45vw, 18.7svh); }
+  .quote-second { font-size: min(14.45vw, 21.6svh); margin-block-start: min(6.15vw, 4.6svh); }
+  .quote-second[data-long] { font-size: min(12.4vw, 21.6svh); }
+  .quote-en { margin: min(12.6vw, 8svh) 0 0 .55vw; font-size: clamp(16px, 4.43vw, 25px); }
+  .screen-link { inset-inline-end: 8.6%; inset-block-end: 10.6%; font-size: clamp(18px, 5.1vw, 30px); }
+  .screen-link-start { inset-inline-end: auto; inset-inline-start: 7.4%; font-size: 14px; }
+  .quote-library-label { inset-inline-start: 8%; }
+}

@@ -1,0 +1,64 @@
+name: Sync and publish WeiWS records
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+  schedule:
+    - cron: '5 0 1 * *'
+    - cron: '30 13 * * *'
+
+concurrency:
+  group: weiws-records-pages
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+  pages: read
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v6
+      - uses: actions/setup-node@v6
+        with:
+          node-version: '24'
+      - name: Sync WCA, CCS, CCA, and OneCube records
+        run: node scripts/sync-athlete.mjs --config athlete.sync.json
+      - name: Save changed data
+        shell: bash
+        run: |
+          if ! git diff --quiet -- public/results.json; then
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add public/results.json
+            git commit -m "Sync WeiWS WCA, CCS, CCA, and OneCube records"
+            git push
+          fi
+      - name: Install dependencies
+        run: npm ci
+      - name: Build and test
+        run: |
+          npm run build
+          npm run test:sites
+          npm run test:records
+      - name: Upload Pages artifact
+        uses: actions/upload-pages-artifact@v4
+        with:
+          path: dist/client
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4
