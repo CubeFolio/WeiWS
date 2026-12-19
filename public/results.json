@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "checkedAt": "2026-12-18T14:18:19.463Z",
+  "checkedAt": "2026-12-19T14:01:03.649Z",
   "profile": {
     "name": "魏微深",
     "englishName": "Weishen Wei",
@@ -147,8 +147,6 @@
           "basis": "决赛"
         }
       ],
-      "singleMark": "PR",
-      "averageMark": "PR",
       "official": "https://www.cubingsport.com/comps/grades?id=194"
     },
     {
@@ -175,8 +173,6 @@
       "position": 1,
       "totalCompetitors": 62,
       "medals": [],
-      "singleMark": "PR",
-      "averageMark": "CR",
       "official": "https://www.cubingsport.com/comps/grades?id=194"
     },
     {
@@ -2740,8 +2736,8 @@
         "name": "2026CCA江西冬季魔方赛",
         "date": "2026-12-13",
         "endDate": "2026-12-13",
-        "compStatus": 3,
-        "finalized": false
+        "compStatus": 4,
+        "finalized": true
       },
       {
         "id": "131",
@@ -2893,7 +2889,7 @@
         }
       ]
     },
-    "message": "已归档 4 场共 32 条 CCA 记录（3 场已定稿走缓存；每月首日拉赛程，赛事当日按名单抓取）。"
+    "message": "已归档 4 场共 32 条 CCA 记录（4 场已定稿走缓存；每月首日拉赛程，赛事当日按名单抓取）。"
   },
   "onecube": {
     "status": "published",
