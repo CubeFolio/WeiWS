@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "checkedAt": "2026-12-22T14:21:26.130Z",
+  "checkedAt": "2026-12-23T14:23:07.137Z",
   "profile": {
     "name": "魏微深",
     "englishName": "Weishen Wei",
@@ -3158,5 +3158,18 @@
     ],
     "message": "已自动同步 13 场共 44 条 One魔方记录（中匈赛/SSL/地方与线上赛等）。"
   },
-  "notices": []
+  "notices": [
+    {
+      "type": "warn",
+      "message": "CCS 赛事 8710100000000000306 暂未拉取（已保留历史缓存）：429 https://www.cubesports.cc/api/events/8710100000000000306/results"
+    },
+    {
+      "type": "warn",
+      "message": "CCS 赛事 8710100000000000216 暂未拉取（已保留历史缓存）：429 https://www.cubesports.cc/api/events/8710100000000000216/results"
+    },
+    {
+      "type": "warn",
+      "message": "CCS 赛事 8710100000000000401 暂未拉取（已保留历史缓存）：429 https://www.cubesports.cc/api/events/8710100000000000401/results"
+    }
+  ]
 }
