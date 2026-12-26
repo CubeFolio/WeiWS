@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "checkedAt": "2026-12-25T14:16:00.895Z",
+  "checkedAt": "2026-12-26T14:04:27.596Z",
   "profile": {
     "name": "魏微深",
     "englishName": "Weishen Wei",
@@ -2729,7 +2729,7 @@
   },
   "cca": {
     "status": "published",
-    "lastCheckMode": "idle-skip",
+    "lastCheckMode": "event-day-roster-skip",
     "competitions": [
       {
         "id": "194",
