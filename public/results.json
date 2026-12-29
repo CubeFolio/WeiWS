@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "checkedAt": "2026-12-28T14:26:42.731Z",
+  "checkedAt": "2026-12-29T20:55:39.100Z",
   "profile": {
     "name": "魏微深",
     "englishName": "Weishen Wei",
@@ -2111,6 +2111,25 @@
       "official": "https://ss.sxmfxh.com/#/comp?id=1431"
     },
     {
+      "id": "ccs-8713900000000004162",
+      "source": "CCS",
+      "platform": "中国魔方运动数字平台",
+      "competition": "2025年中国魔方运动巡回赛系列活动（武汉站）个人全能+团体",
+      "city": "湖北省武汉市蔡甸区融媒体中心（新福路8号）",
+      "country": "CN",
+      "date": "2025-08-24",
+      "event": "all_around",
+      "eventName": "多项全能",
+      "round": "第一轮",
+      "format": "单次",
+      "attempts": [],
+      "best": 8119,
+      "average": null,
+      "position": null,
+      "medals": [],
+      "official": "https://www.cubesports.cc/events/8710100000000000217/results"
+    },
+    {
       "id": "ccs-8713000000000001041",
       "source": "CCS",
       "platform": "中国魔方运动数字平台",
@@ -2723,13 +2742,19 @@
         "name": "2025年中国魔方运动巡回赛系列活动（武汉站）-个人单项",
         "startDate": "2025-08-23",
         "endDate": "2025-08-24"
+      },
+      {
+        "id": "8710100000000000217",
+        "name": "2025年中国魔方运动巡回赛系列活动（武汉站）个人全能+团体",
+        "startDate": "2025-08-24",
+        "endDate": "2025-08-24"
       }
     ],
-    "message": "已自动同步 2 条 CCS（棋牌中心）公开记录。"
+    "message": "已自动同步 3 条 CCS（棋牌中心）公开记录。"
   },
   "cca": {
     "status": "published",
-    "lastCheckMode": "event-day-roster-skip",
+    "lastCheckMode": "idle-skip",
     "competitions": [
       {
         "id": "194",
@@ -3169,7 +3194,7 @@
     },
     {
       "type": "warn",
-      "message": "CCS 赛事 8710100000000000401 暂未拉取（已保留历史缓存）：429 https://www.cubesports.cc/api/events/8710100000000000401/results"
+      "message": "CCS 赛事 8710100000000000393 暂未拉取（已保留历史缓存）：429 https://www.cubesports.cc/api/events/8710100000000000393/results"
     }
   ]
 }
