@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "checkedAt": "2026-12-29T20:55:39.100Z",
+  "checkedAt": "2026-12-30T20:23:51.946Z",
   "profile": {
     "name": "魏微深",
     "englishName": "Weishen Wei",
@@ -3195,6 +3195,14 @@
     {
       "type": "warn",
       "message": "CCS 赛事 8710100000000000393 暂未拉取（已保留历史缓存）：429 https://www.cubesports.cc/api/events/8710100000000000393/results"
+    },
+    {
+      "type": "warn",
+      "message": "CCS 赛事 8710100000000000217 暂未拉取（已保留历史缓存）：429 https://www.cubesports.cc/api/events/8710100000000000217/results"
+    },
+    {
+      "type": "warn",
+      "message": "CCS 赛事 8710100000000000401 暂未拉取（已保留历史缓存）：429 https://www.cubesports.cc/api/events/8710100000000000401/results"
     }
   ]
 }
