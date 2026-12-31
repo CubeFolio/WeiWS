@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "checkedAt": "2026-12-30T20:23:51.946Z",
+  "checkedAt": "2026-12-31T20:38:53.438Z",
   "profile": {
     "name": "魏微深",
     "englishName": "Weishen Wei",
@@ -2754,7 +2754,7 @@
   },
   "cca": {
     "status": "published",
-    "lastCheckMode": "idle-skip",
+    "lastCheckMode": "event-day-roster-skip",
     "competitions": [
       {
         "id": "194",
@@ -2790,91 +2790,21 @@
       }
     ],
     "calendar": {
-      "refreshedMonth": "2026-12",
-      "refreshedAt": "2026-12-14T13:11:55.982Z",
+      "refreshedMonth": "2027-01",
+      "refreshedAt": "2026-12-31T20:38:53.438Z",
       "upcoming": [
         {
-          "id": "233",
-          "name": "2026CCA西北大学魔方赛",
-          "date": "2026-12-13",
-          "endDate": "2026-12-13",
+          "id": "243",
+          "name": "2026CCA无锡市积余实验学校魔方赛",
+          "date": "2026-12-30",
+          "endDate": "2026-12-30",
           "compStatus": 3
         },
         {
-          "id": "194",
-          "name": "2026CCA江西冬季魔方赛",
-          "date": "2026-12-13",
-          "endDate": "2026-12-13",
-          "compStatus": 3
-        },
-        {
-          "id": "227",
-          "name": "2026CCA龙岩师范附属小学校园赛",
-          "date": "2026-12-18",
-          "endDate": "2026-12-18",
-          "compStatus": 3
-        },
-        {
-          "id": "225",
-          "name": "2026CCA冬至智能魔方赛",
-          "date": "2026-12-19",
-          "endDate": "2026-12-20",
-          "compStatus": 3
-        },
-        {
-          "id": "222",
-          "name": "2026魔方段位认证赛（山东青岛站）No.17",
-          "date": "2026-12-19",
-          "endDate": "2026-12-19",
-          "compStatus": 3
-        },
-        {
-          "id": "217",
-          "name": "2026山东省第十一届魔方黄金联赛",
-          "date": "2026-12-19",
-          "endDate": "2026-12-19",
-          "compStatus": 3
-        },
-        {
-          "id": "228",
-          "name": "2026CCA成都魔方公开赛",
-          "date": "2026-12-20",
-          "endDate": "2026-12-20",
-          "compStatus": 3
-        },
-        {
-          "id": "230",
-          "name": "2026CCA合肥冬季魔方赛",
-          "date": "2026-12-26",
-          "endDate": "2026-12-26",
-          "compStatus": 3
-        },
-        {
-          "id": "218",
-          "name": "2026CCA肥城冬季魔方赛",
-          "date": "2026-12-26",
-          "endDate": "2026-12-26",
-          "compStatus": 3
-        },
-        {
-          "id": "207",
-          "name": "2026CCA北京冬季魔方赛",
-          "date": "2026-12-26",
-          "endDate": "2026-12-26",
-          "compStatus": 3
-        },
-        {
-          "id": "236",
-          "name": "2026成都大学魔方数独新生赛",
-          "date": "2026-12-27",
-          "endDate": "2026-12-27",
-          "compStatus": 3
-        },
-        {
-          "id": "235",
-          "name": "2026CCA长沙冬季魔方赛",
-          "date": "2026-12-27",
-          "endDate": "2026-12-27",
+          "id": "244",
+          "name": "2027成都跨年魔方赛",
+          "date": "2026-12-31",
+          "endDate": "2027-01-01",
           "compStatus": 3
         },
         {
@@ -2892,6 +2822,27 @@
           "compStatus": 3
         },
         {
+          "id": "240",
+          "name": "2027CCA烟台新年魔方赛",
+          "date": "2027-01-02",
+          "endDate": "2027-01-02",
+          "compStatus": 3
+        },
+        {
+          "id": "234",
+          "name": "2027CCA小寒智能魔方赛",
+          "date": "2027-01-02",
+          "endDate": "2027-01-03",
+          "compStatus": 3
+        },
+        {
+          "id": "239",
+          "name": "2027CCA杭州新年魔方赛",
+          "date": "2027-01-09",
+          "endDate": "2027-01-09",
+          "compStatus": 3
+        },
+        {
           "id": "237",
           "name": "2027CCA慈溪魔方公开赛",
           "date": "2027-01-09",
@@ -2906,9 +2857,30 @@
           "compStatus": 3
         },
         {
+          "id": "246",
+          "name": "2027CCA上海新年魔方赛",
+          "date": "2027-01-23",
+          "endDate": "2027-01-23",
+          "compStatus": 3
+        },
+        {
+          "id": "242",
+          "name": "2027CCA菏泽新年魔方赛",
+          "date": "2027-01-23",
+          "endDate": "2027-01-23",
+          "compStatus": 3
+        },
+        {
           "id": "223",
           "name": "2027CCA秦皇岛新年魔方赛",
           "date": "2027-01-23",
+          "endDate": "2027-01-24",
+          "compStatus": 3
+        },
+        {
+          "id": "247",
+          "name": "2027CCA上海中学生魔方赛",
+          "date": "2027-01-24",
           "endDate": "2027-01-24",
           "compStatus": 3
         }
